@@ -1,0 +1,4 @@
+Data structures are very important in computer science.
+A stack follows the last in first out rule.
+A queue follows the first in first out rule.
+Dynamic programming solves problems by remembering subproblem results.
